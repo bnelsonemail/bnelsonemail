@@ -1,3 +1,10 @@
 # IDE Config Files
 .idea
 .vscode
+
+# Other Directories
+engineering/
+financial/
+machine_learning/
+pencils_python/
+backend/
