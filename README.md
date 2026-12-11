@@ -113,7 +113,7 @@ This work prioritizes **data realism**, **engineering constraints**, and **defen
 
 ### 💧 Hydraulic Analysis Suite — Modern Engineering Software for Hydraulic Analysis
 
-[Hydraulic Analysis Suite](https://github.com/Brice-Engineering-Projects/hydraulic-analysis-suite)
+[Hydraulic Analysis Suite](https://github.com/brice-applied-modeling/hydraulic-analysis-suite)
 
 A Python-based hydraulic engineering platform designed to support the analysis and design of water and wastewater infrastructure. The project combines established hydraulic principles with modern software engineering practices to improve engineering workflows, promote reusable calculations, and provide a foundation for future infrastructure analytics applications.
 
@@ -156,7 +156,7 @@ Rather than functioning as a collection of standalone calculators, the Hydraulic
 
 ### 📡 Suspicious Sensor — Probabilistic Infrastructure Analytics
 
-[Suspicious Sensor](https://github.com/Brice-Engineering-Projects/suspicious-sensor)
+[Suspicious Sensor](https://github.com/brice-applied-modeling/suspicious-sensor)
 
 A probabilistic infrastructure analytics project focused on investigating anomalous pressure sensor behavior within municipal water distribution systems. The project combines statistical modeling, anomaly detection, data quality assessment, and engineering judgment to distinguish sensor faults from legitimate system events.
 
@@ -198,48 +198,42 @@ Rather than treating every anomalous reading as a system failure, this project e
 
 ### 💰 Cost Query Pro — Infrastructure Cost Intelligence & Analytics Platform
 
-
 [Cost Query Pro](https://github.com/Brice-Engineering-Projects/Cost-Query-Pro)
 
-An infrastructure cost intelligence platform designed to transform historical construction cost data into actionable engineering insights through analytics, automation, and applied machine learning.
+An independently developed infrastructure cost intelligence platform focused on transforming historical construction bid data into structured, searchable information that supports engineering estimates, project planning, and capital investment decisions.
 
-Built for engineers, estimators, project managers, and decision-makers, Cost Query Pro is designed to centralize infrastructure cost data, improve estimate consistency, and provide a foundation for predictive cost analytics.
+The project combines civil engineering domain knowledge with Python, data engineering, backend development, and automation to address the challenges of fragmented historical cost records and inconsistent estimating workflows.
 
-**Status:** 🟢 Active Development
+The original project was subsequently adopted as the foundation for an internal corporate cost intelligence initiative. The personal open-source project remains distinct from the corporate implementation.
 
-**Primary Competencies:** Infrastructure Analytics • Data Engineering • Backend Development • Cost Intelligence • API Design
+**Primary Competencies:** Infrastructure Cost Intelligence • Data Engineering • Backend Development • Engineering Economics • Software Architecture
 
-#### Current Capabilities
+#### Developed Capabilities
 
-- Project and bid item data management
-- CSV and Excel import with schema validation
+- Structured project and bid item data management
+- CSV and Excel ingestion with schema validation
 - Duplicate detection and data quality reporting
-- RESTful APIs for querying infrastructure cost data
-- Secure authentication and role-based access
-- AI-assisted scope analysis and WBS generation
-- Export pipelines for downstream reporting and analysis
+- RESTful APIs for querying historical construction costs
+- Authentication and role-based access
+- AI-assisted scope analysis and work breakdown structure generation
+- Data export for downstream engineering analysis and reporting
 
-#### Planned Development
+#### Future Research & Development
 
-- Historical cost normalization
-- Regional cost modeling
-- Bid item anomaly detection
-- Predictive cost estimation
-- Infrastructure cost forecasting
-- Interactive dashboards and reporting
-- Decision-support analytics
+- Historical cost normalization and regional cost comparisons
+- Statistical characterization of construction unit prices
+- Bid item anomaly detection and predictive cost estimation
+- Modern backend and frontend architecture
+- Integration with independent probabilistic capital budget and lifecycle planning research
 
 #### Engineering Focus
 
-- Transforming historical bid data into actionable engineering intelligence
-- Building scalable data pipelines for infrastructure analytics
-- Developing maintainable backend architecture that supports analytical workflows
-- Applying software engineering principles to improve engineering estimating processes
+- Improving access to historical construction cost information
+- Supporting consistent, traceable engineering estimates
+- Translating engineering business requirements into practical software capabilities
+- Establishing reliable data foundations for infrastructure cost analytics and decision support
 
-**Goal:** Develop a comprehensive infrastructure cost intelligence platform that enables engineers and organizations to analyze historical costs, improve estimating accuracy, and support data-driven project planning through modern analytics.
-
-**Long-Term Vision**
->Develop a production-ready infrastructure analytics platform that enables utilities to prioritize asset replacement, quantify infrastructure risk, and support engineering decision-making through applied machine learning and modern software engineering.
+**Goal:** Develop a maintainable infrastructure cost intelligence platform that supports evidence-based estimating, project planning, and capital investment decisions.
 
 ---
 
@@ -298,36 +292,6 @@ Some start as focused investigations into new analytical techniques, mathematica
 These projects provide an opportunity to explore new ideas, validate approaches, and expand my understanding of topics that may shape future infrastructure analytics applications.
 
 While smaller in scope, each project represents an intentional investment in continuous learning and technical growth.
-
----
-
-### 📈 Default Detect — Credit Risk Modeling & Explainability
-
-An applied machine learning project exploring credit risk prediction using supervised learning techniques and SHAP-based model explainability.
-
-Although the application domain differs from infrastructure, the project provides valuable experience with classification models, feature engineering, model interpretation, and deployment concepts that are directly transferable to future infrastructure analytics projects.
-
-**Focus Areas**
-
-- Classification modeling
-- Model explainability (SHAP)
-- Feature engineering
-- Applied machine learning
-
----
-
-### 🌎 NASA SpaceApps — Climate Data Modeling
-
-An exploratory data science project applying analytical techniques to publicly available environmental and climate datasets.
-
-The project emphasizes data exploration, visualization, and analytical reasoning while providing experience working with complex real-world datasets.
-
-**Focus Areas**
-
-- Exploratory data analysis
-- Environmental datasets
-- Data visualization
-- Scientific computing
 
 ---
 
@@ -406,11 +370,12 @@ As my portfolio has grown, I've organized related projects into dedicated GitHub
 Although each organization has a distinct purpose, they all contribute toward the same long-term vision of applying engineering, analytics, and software development to solve real-world infrastructure challenges.
 
 | Organization | Primary Focus | Description |
-|--------------|---------------|-------------|
-| **Brice Engineering Projects** | Engineering Software | Hydraulic analysis, engineering utilities, cost intelligence, and software developed specifically for civil infrastructure applications. |
-| **Brice Machine Learning** | Infrastructure Analytics | Applied machine learning, predictive modeling, anomaly detection, and infrastructure risk analytics. |
-| **Brice Backend Projects** | Backend Development | APIs, authentication, databases, automation, and reusable backend components that support engineering applications. |
-| **Brice Physics Projects** | Scientific Computing | Simulation, mathematical modeling, probability, and scientific programming projects developed out of personal curiosity and research. |
+| -------------- | --------------- | ------------- |
+| **[Brice Applied Modeling](https://github.com/brice-applied-modeling)** | Applied Engineering & Computational Modeling | Numerical methods, hydraulic modeling, probabilistic simulation, engineering economics, infrastructure lifecycle analysis, capital budget risk, and engineering decision-support systems. |
+| **[Brice Engineering Projects](https://github.com/Brice-Engineering-Projects)** | Engineering Software | Engineering utilities, cost intelligence, automation, and software developed specifically for civil infrastructure applications. |
+| **[Brice Machine Learning](https://github.com/Brice-Machine-Learning)** | Infrastructure Analytics | Applied machine learning, predictive modeling, anomaly detection, and infrastructure risk analytics. |
+| **[Brice Backend Projects](https://github.com/Brice-Backend-Projects)** | Backend Development | APIs, authentication, databases, automation, and reusable backend components that support engineering applications. |
+| **[Brice Physics Projects](https://github.com/Brice-Physics-Projects)** | Scientific Computing | Simulation, mathematical modeling, probability, and scientific programming projects developed out of personal curiosity and research. |
 
 Together, these organizations document my ongoing journey toward building practical engineering software and infrastructure analytics platforms that combine traditional engineering expertise with modern software development and applied machine learning.
 
