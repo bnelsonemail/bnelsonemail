@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Brice Nelson
 
-## 🏗️ Infrastructure Analytics | Applied Machine Learning | Engineering Software
+## 🏗️ Engineering Software | Infrastructure Analytics | Applied Computational Modeling
 
 🧠 **Licensed Professional Engineer with over 25 years of experience designing municipal water and wastewater infrastructure.**
 
@@ -64,50 +64,55 @@ My goal is to build practical engineering software that transforms data into inf
 
 ## ⭐ Flagship Projects
 
-The projects below represent my primary areas of focus and collectively support my long-term vision for Infrastructure Analytics. While each project addresses a different engineering challenge, they all share a common objective: applying modern software engineering and data-driven techniques to improve how infrastructure is designed, managed, and maintained.
+The projects below represent my primary areas of software development, applied engineering, and computational research. Collectively, they support a broader vision of improving infrastructure design, management, and investment decisions through engineering expertise, modern software architecture, and data-driven analysis.
 
-Each project is being developed with an emphasis on engineering rigor, maintainable software architecture, and practical real-world applications.
+These projects span independently developed software with demonstrated business applications, open-source engineering tools, probabilistic modeling, and applied machine learning research.
+
+Each project emphasizes engineering rigor, maintainable software architecture, reproducibility, and practical infrastructure applications.
 
 ---
 
-### 🚰 Toronto Pipeline Failure Prediction — Applied ML & Infrastructure Risk System
+### 💰 Cost Query Pro (CQP) — Infrastructure Cost Intelligence & Analytics Platform
 
-[Toronto Pipeline Failure Predict](https://github.com/Brice-Machine-Learning/Toronto-Pipeline-Failure-Predict)
+**Repository Status:** Private | Independently Developed Software
 
-A real-world **applied machine learning project** focused on predicting **water main failure risk** using public infrastructure, environmental, and asset data from the City of Toronto. The project is intentionally designed as the foundation for a deployable **infrastructure analytics platform**, not a standalone model.
+An independently developed infrastructure cost intelligence platform focused on transforming historical construction bid data into structured, searchable information that supports engineering estimates, project planning, and capital investment decisions.
 
-This work prioritizes **data realism**, **engineering constraints**, and **defensible modeling decisions**, reflecting the realities faced by municipal utilities where data is incomplete, heterogeneous, and operationally constrained.
+The project combines civil engineering domain knowledge with Python, data engineering, backend development, and software architecture to address the challenges of fragmented historical cost records and inconsistent estimating workflows.
 
-**Status:** 🟢 Active Development
-**Primary Competencies:** Applied Machine Learning • Infrastructure Analytics • Feature Engineering • Risk Modeling • Data Engineering
+The original project was subsequently adopted as the foundation for an internal corporate cost intelligence initiative. The independently developed project remains distinct from the corporate implementation.
 
-#### Applied ML Focus
+**Primary Competencies:** Infrastructure Cost Intelligence • Data Engineering • Backend Development • Engineering Economics • Software Architecture
 
-* Asset-level feature engineering (installation year, material, diameter, environmental exposure)
-* Spatial and temporal aggregation of infrastructure and failure data
-* Failure labeling under incomplete and inconsistent municipal records
-* Model evaluation aligned with risk prioritization, not academic metrics
-* Explicit handling of uncertainty and data limitations
+#### Developed Capabilities
 
-#### Systems & Backend Direction (In Progress / Planned)
+- Structured project and bid item data management
+- CSV and Excel ingestion with schema validation
+- Duplicate detection and data quality reporting
+- RESTful APIs for querying historical construction costs
+- Authentication and role-based access
+- AI-assisted scope analysis and work breakdown structure generation
+- Data export for downstream engineering analysis and reporting
 
-* Backend service to operationalize risk scoring and model inference
-* Secure authentication and role-based access for internal and stakeholder users
-* API endpoints for asset-level risk queries and scenario analysis
-* Dashboard integration for infrastructure risk visualization (Power BI or equivalent BI tooling)
-* Deployment-focused design emphasizing reproducibility, auditability, and model versioning
+#### Applied Research Interests
 
-#### Engineering Philosophy
+- Historical cost normalization and regional cost comparisons
+- Statistical characterization of construction unit prices
+- Construction cost uncertainty and probabilistic estimating
+- Infrastructure capital investment and lifecycle economics
+- Data-driven engineering decision support
 
-* ML treated as a system component, not a notebook artifact
-* Clear separation between data processing, modeling logic, and serving layers
-* Design decisions driven by how results will be consumed by engineers, planners, and decision-makers
+#### Engineering & Business Value
 
-**Goal** 
->Deliver an applied ML–driven infrastructure risk system that bridges modeling, backend services, and operational dashboards—demonstrating end-to-end thinking from raw municipal data to deployable decision support.
+- Improving accessibility and reliability of historical construction cost information
+- Supporting consistent, traceable engineering estimates
+- Translating engineering business requirements into practical software solutions
+- Demonstrating the commercial applicability of infrastructure analytics
+- Establishing reliable data foundations for capital investment decisions
 
-**Long-Term Vision**
->Develop a production-ready infrastructure analytics platform that enables utilities to prioritize asset replacement, quantify infrastructure risk, and support engineering decision-making through applied machine learning and modern software engineering.
+**Objective:** Advance the application of software engineering, computational methods, and infrastructure analytics to evidence-based engineering and capital investment decisions.
+
+*The source code is maintained in a private repository.*
 
 ---
 
@@ -196,47 +201,44 @@ Rather than treating every anomalous reading as a system failure, this project e
 
 ---
 
-### 💰 Cost Query Pro (CQP) — Infrastructure Cost Intelligence & Analytics Platform
+### 🚰 Toronto Pipeline Failure Prediction — Applied ML & Infrastructure Risk System
 
-**Repository Status:** Private | Independently Developed Software
+[Toronto Pipeline Failure Predict](https://github.com/Brice-Machine-Learning/Toronto-Pipeline-Failure-Predict)
 
-An independently developed infrastructure cost intelligence platform focused on transforming historical construction bid data into structured, searchable information that supports engineering estimates, project planning, and capital investment decisions.
+A real-world **applied machine learning project** focused on predicting **water main failure risk** using public infrastructure, environmental, and asset data from the City of Toronto. The project is intentionally designed as the foundation for a deployable **infrastructure analytics platform**, not a standalone model.
 
-The project combines civil engineering domain knowledge with Python, data engineering, backend development, and software architecture to address the challenges of fragmented historical cost records and inconsistent estimating workflows.
+This work prioritizes **data realism**, **engineering constraints**, and **defensible modeling decisions**, reflecting the realities faced by municipal utilities where data is incomplete, heterogeneous, and operationally constrained.
 
-The original project was subsequently adopted as the foundation for an internal corporate cost intelligence initiative. The independently developed project remains distinct from the corporate implementation.
+**Status:** 🟢 Active Development
+**Primary Competencies:** Applied Machine Learning • Infrastructure Analytics • Feature Engineering • Risk Modeling • Data Engineering
 
-**Primary Competencies:** Infrastructure Cost Intelligence • Data Engineering • Backend Development • Engineering Economics • Software Architecture
+#### Applied ML Focus
 
-#### Developed Capabilities
+* Asset-level feature engineering (installation year, material, diameter, environmental exposure)
+* Spatial and temporal aggregation of infrastructure and failure data
+* Failure labeling under incomplete and inconsistent municipal records
+* Model evaluation aligned with risk prioritization, not academic metrics
+* Explicit handling of uncertainty and data limitations
 
-- Structured project and bid item data management
-- CSV and Excel ingestion with schema validation
-- Duplicate detection and data quality reporting
-- RESTful APIs for querying historical construction costs
-- Authentication and role-based access
-- AI-assisted scope analysis and work breakdown structure generation
-- Data export for downstream engineering analysis and reporting
+#### Systems & Backend Direction (In Progress / Planned)
 
-#### Applied Research Interests
+* Backend service to operationalize risk scoring and model inference
+* Secure authentication and role-based access for internal and stakeholder users
+* API endpoints for asset-level risk queries and scenario analysis
+* Dashboard integration for infrastructure risk visualization (Power BI or equivalent BI tooling)
+* Deployment-focused design emphasizing reproducibility, auditability, and model versioning
 
-- Historical cost normalization and regional cost comparisons
-- Statistical characterization of construction unit prices
-- Construction cost uncertainty and probabilistic estimating
-- Infrastructure capital investment and lifecycle economics
-- Data-driven engineering decision support
+#### Engineering Philosophy
 
-#### Engineering & Business Value
+* ML treated as a system component, not a notebook artifact
+* Clear separation between data processing, modeling logic, and serving layers
+* Design decisions driven by how results will be consumed by engineers, planners, and decision-makers
 
-- Improving accessibility and reliability of historical construction cost information
-- Supporting consistent, traceable engineering estimates
-- Translating engineering business requirements into practical software solutions
-- Demonstrating the commercial applicability of infrastructure analytics
-- Establishing reliable data foundations for capital investment decisions
+**Goal** 
+>Deliver an applied ML–driven infrastructure risk system that bridges modeling, backend services, and operational dashboards—demonstrating end-to-end thinking from raw municipal data to deployable decision support.
 
-**Objective:** Advance the application of software engineering, computational methods, and infrastructure analytics to evidence-based engineering and capital investment decisions.
-
-*The source code is maintained in a private repository.*
+**Long-Term Vision**
+>Develop a production-ready infrastructure analytics platform that enables utilities to prioritize asset replacement, quantify infrastructure risk, and support engineering decision-making through applied machine learning and modern software engineering.
 
 ---
 
