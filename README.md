@@ -196,15 +196,15 @@ Rather than treating every anomalous reading as a system failure, this project e
 
 ---
 
-### 💰 Cost Query Pro — Infrastructure Cost Intelligence & Analytics Platform
+### 💰 Cost Query Pro (CQP) — Infrastructure Cost Intelligence & Analytics Platform
 
-[Cost Query Pro](https://github.com/Brice-Engineering-Projects/Cost-Query-Pro)
+**Repository Status:** Private | Independently Developed Software
 
 An independently developed infrastructure cost intelligence platform focused on transforming historical construction bid data into structured, searchable information that supports engineering estimates, project planning, and capital investment decisions.
 
-The project combines civil engineering domain knowledge with Python, data engineering, backend development, and automation to address the challenges of fragmented historical cost records and inconsistent estimating workflows.
+The project combines civil engineering domain knowledge with Python, data engineering, backend development, and software architecture to address the challenges of fragmented historical cost records and inconsistent estimating workflows.
 
-The original project was subsequently adopted as the foundation for an internal corporate cost intelligence initiative. The personal open-source project remains distinct from the corporate implementation.
+The original project was subsequently adopted as the foundation for an internal corporate cost intelligence initiative. The independently developed project remains distinct from the corporate implementation.
 
 **Primary Competencies:** Infrastructure Cost Intelligence • Data Engineering • Backend Development • Engineering Economics • Software Architecture
 
@@ -218,22 +218,25 @@ The original project was subsequently adopted as the foundation for an internal 
 - AI-assisted scope analysis and work breakdown structure generation
 - Data export for downstream engineering analysis and reporting
 
-#### Future Research & Development
+#### Applied Research Interests
 
 - Historical cost normalization and regional cost comparisons
 - Statistical characterization of construction unit prices
-- Bid item anomaly detection and predictive cost estimation
-- Modern backend and frontend architecture
-- Integration with independent probabilistic capital budget and lifecycle planning research
+- Construction cost uncertainty and probabilistic estimating
+- Infrastructure capital investment and lifecycle economics
+- Data-driven engineering decision support
 
-#### Engineering Focus
+#### Engineering & Business Value
 
-- Improving access to historical construction cost information
+- Improving accessibility and reliability of historical construction cost information
 - Supporting consistent, traceable engineering estimates
-- Translating engineering business requirements into practical software capabilities
-- Establishing reliable data foundations for infrastructure cost analytics and decision support
+- Translating engineering business requirements into practical software solutions
+- Demonstrating the commercial applicability of infrastructure analytics
+- Establishing reliable data foundations for capital investment decisions
 
-**Goal:** Develop a maintainable infrastructure cost intelligence platform that supports evidence-based estimating, project planning, and capital investment decisions.
+**Objective:** Advance the application of software engineering, computational methods, and infrastructure analytics to evidence-based engineering and capital investment decisions.
+
+*The source code is maintained in a private repository.*
 
 ---
 
